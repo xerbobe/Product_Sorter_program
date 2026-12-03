@@ -18,6 +18,6 @@ products.sort(function(a, b) {
 
 products.forEach(
     function(product, index) {
-        console.log("Shelf " + (index + 1) + ":", "Product: " + product.name, "Price: " + product.price) //added shelf showing
+        console.log("Shelf: " + (index + 1), "Product: " + product.name, "Price: " + product.price) //added shelf showing
     }
 ) //showing result
